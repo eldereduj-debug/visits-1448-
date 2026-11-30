@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>خطة متابعة أعمال مدارس التعليم المستمر - الفصل الدراسي الأول 1448 هـ</title>
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --primary-dark: #0f172a;
+      --accent: #2563eb;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --done-bg: #dcfce7;
+      --done-text: #166534;
+      --sched-bg: #fef3c7;
+      --sched-text: #92400e;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Tahoma", "Arial", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+      color: #ffffff;
+      padding: 28px 20px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.14);
+    }
+
+    .header-inner {
+      max-width: 1420px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .org-tag {
+      font-size: 12.5px;
+      opacity: 0.88;
+      margin-bottom: 4px;
+    }
+
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 22px;
+    }
+
+    .meta-line {
+      font-size: 13px;
+      opacity: 0.92;
+    }
+
+    .header-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 8px;
+      padding: 10px 15px;
+      font-size: 13px;
+      font-weight: bold;
+      font-family: inherit;
+      cursor: pointer;
+      transition: transform 0.12s ease, opacity 0.15s ease, background-color 0.15s ease;
+    }
+
+    .btn:hover {
+      opacity: 0.95;
+      transform: translateY(-1px);
+    }
+
+    .btn-export {
+      background-color: #16a34a;
+      color: #ffffff;
+    }
+
+    .btn-print {
+      background-color: #ffffff;
+      color: var(--primary-dark);
+    }
+
+    .btn-clear-status {
+      background-color: #ef4444;
+      color: #ffffff;
+    }
+
+    .container {
+      max-width: 1420px;
+      margin: 24px auto;
+      padding: 0 16px 52px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .stat-card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 18px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+      border-right: 4px solid var(--accent);
+    }
+
+    .stat-card .title {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .stat-card .num {
+      font-size: 26px;
+      font-weight: bold;
+      color: var(--primary-dark);
+    }
+
+    .panel {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 18px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+      margin-bottom: 20px;
+    }
+
+    .filters-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px 12px;
+      font-size: 13.5px;
+      font-family: inherit;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      background-color: #ffffff;
+      color: var(--text);
+    }
+
+    input:focus, select:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    }
+
+    .btn-reset {
+      background-color: #e2e8f0;
+      color: #1e293b;
+      width: 100%;
+    }
+
+    .btn-reset:hover {
+      background-color: #cbd5e1;
+    }
+
+    .section-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .section-heading h2 {
+      margin: 0;
+      font-size: 17px;
+      color: var(--primary-dark);
+    }
+
+    .section-heading span {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .matrix-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 14px;
+    }
+
+    .supervisor-box {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      background-color: #f8fafc;
+    }
+
+    .supervisor-box-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .supervisor-box-header strong {
+      font-size: 14px;
+      color: var(--primary-dark);
+    }
+
+    .rate-pill {
+      background-color: #dcfce7;
+      color: #166534;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 2px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      background-color: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #2563eb, #16a34a);
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    .month-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      padding: 4px 0;
+      color: #334155;
+    }
+
+    .month-counts {
+      font-weight: bold;
+    }
+
+    .table-card {
+      background: var(--card);
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+      overflow: hidden;
+    }
+
+    .table-responsive {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 1180px;
+    }
+
+    thead th {
+      background-color: var(--primary-dark);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: bold;
+      padding: 13px 12px;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    tbody td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+      vertical-align: middle;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #f8fafc;
+    }
+
+    tbody tr:hover {
+      background-color: #eff6ff;
+    }
+
+    tbody tr.is-done {
+      background-color: #f0fdf4;
+    }
+
+    .badge-month {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: bold;
+      background-color: #dbeafe;
+      color: #1d4ed8;
+      white-space: nowrap;
+    }
+
+    .status-btn {
+      border: none;
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 12px;
+      font-weight: bold;
+      font-family: inherit;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: transform 0.1s ease, opacity 0.15s ease;
+    }
+
+    .status-btn:hover {
+      transform: scale(1.03);
+    }
+
+    .status-scheduled {
+      background-color: var(--sched-bg);
+      color: var(--sched-text);
+    }
+
+    .status-done {
+      background-color: var(--done-bg);
+      color: var(--done-text);
+    }
+
+    .note-input {
+      min-width: 210px;
+      padding: 7px 10px;
+      font-size: 12.5px;
+      border: 1px solid #cbd5e1;
+      border-radius: 7px;
+      background-color: #ffffff;
+    }
+
+    .note-input:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .note-print-text {
+      display: none;
+    }
+
+    .empty-box {
+      text-align: center;
+      padding: 36px 16px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .print-banner {
+      display: none;
+    }
+
+    @media print {
+      header, .panel:not(.summary-panel), .header-actions, .status-btn, .note-input {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+      }
+      .table-card, .stat-card, .supervisor-box {
+        box-shadow: none;
+        border: 1px solid #cbd5e1;
+      }
+      .note-print-text {
+        display: inline;
+      }
+      .print-banner {
+        display: block !important;
+        text-align: center;
+        margin-bottom: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div>
+        <div class="org-tag">المملكة العربية السعودية — وزارة التعليم — الإدارة العامة للتعليم بمحافظة جدة — قسم التعليم المستمر</div>
+        <h1>خطة متابعة أعمال مدارس التعليم المستمر — الفصل الدراسي الأول 1448 هـ</h1>
+        <div class="meta-line">الرقم: 4800329096 | تاريخ الخطة: 8 / 6 / 1448 هـ</div>
+      </div>
+      <div class="header-actions">
+        <button class="btn btn-export" id="exportBtn">تصدير Excel (CSV)</button>
+        <button class="btn btn-print" onclick="window.print()">طباعة الخطة</button>
+        <button class="btn btn-clear-status" id="clearStatusBtn">إعادة الكل إلى مجدولة</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="print-banner">
+      <h2>الإدارة العامة للتعليم بمحافظة جدة — قسم التعليم المستمر</h2>
+      <p>خطة متابعة أعمال مدارس التعليم المستمر للفصل الدراسي الأول 1448 هـ (الرقم: 4800329096 — التاريخ: 8 / 6 / 1448 هـ)</p>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="title">إجمالي الزيارات المعروضة</div>
+        <div class="num" id="statTotal">0</div>
+      </div>
+      <div class="stat-card" style="border-right-color: #16a34a;">
+        <div class="title">الزيارات المنفذة</div>
+        <div class="num" id="statDone">0</div>
+      </div>
+      <div class="stat-card" style="border-right-color: #d97706;">
+        <div class="title">الزيارات المجدولة</div>
+        <div class="num" id="statScheduled">0</div>
+      </div>
+      <div class="stat-card" style="border-right-color: #0284c7;">
+        <div class="title">نسبة الإنجاز الكلية</div>
+        <div class="num" id="statRate">0%</div>
+      </div>
+      <div class="stat-card" style="border-right-color: #7c3aed;">
+        <div class="title">عدد المدارس المزورة</div>
+        <div class="num" id="statSchools">0</div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="filters-grid">
+        <input type="text" id="searchInput" placeholder="ابحث بالمدرسة، المشرف، التاريخ، الملاحظة...">
+        <select id="supervisorFilter">
+          <option value="الكل">جميع المشرفين</option>
+        </select>
+        <select id="schoolFilter">
+          <option value="الكل">جميع المدارس</option>
+        </select>
+        <select id="monthFilter">
+          <option value="الكل">جميع الأشهر</option>
+        </select>
+        <select id="statusFilter">
+          <option value="الكل">جميع الحالات</option>
+          <option value="منفذة">منفذة</option>
+          <option value="مجدولة">مجدولة</option>
+        </select>
+        <button class="btn btn-reset" id="resetBtn">إعادة ضبط الفلاتر</button>
+      </div>
+    </div>
+
+    <div class="panel summary-panel">
+      <div class="section-heading">
+        <h2>نسبة إنجاز كل مشرف والعرض الشهري المجمّع</h2>
+        <span>تُحسب النسبة تلقائياً بناءً على الزيارات المنفذة من إجمالي الزيارات ضمن التصفية الحالية</span>
+      </div>
+      <div class="matrix-grid" id="monthlySummaryGrid"></div>
+    </div>
+
+    <div class="table-card">
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>اسم المدرسة المزورة</th>
+              <th>اسم المشرف الزائر</th>
+              <th>التاريخ (هجري / ميلادي)</th>
+              <th>اليوم</th>
+              <th>الشهر</th>
+              <th>حالة الزيارة</th>
+              <th>ملاحظة الزيارة</th>
+            </tr>
+          </thead>
+          <tbody id="scheduleBody"></tbody>
+        </table>
+      </div>
+      <div id="emptyBox" class="empty-box" style="display: none;">
+        لا توجد زيارات مطابقة لخيارات البحث أو التصفية الحالية.
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STATUS_STORAGE_KEY = "jeddah_cont_ed_visits_status_1448_v1";
+    const NOTES_STORAGE_KEY = "jeddah_cont_ed_visits_notes_1448_v1";
+
+    const rawScheduleData = [
+      // أغسطس 2026
+      { school: "بلاط الشهداء الثانوية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/3/17", greg: "2026/8/30", day: "الأحد", month: "أغسطس 2026" },
+      { school: "حسان بن ثابت المتوسطة للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/3/17", greg: "2026/8/30", day: "الأحد", month: "أغسطس 2026" },
+      { school: "أحمد بن حنبل الثانوية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/3/17", greg: "2026/8/30", day: "الأحد", month: "أغسطس 2026" },
+      { school: "الأمير تركي بن عبدالعزيز المتوسطة للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/3/17", greg: "2026/8/30", day: "الأحد", month: "أغسطس 2026" },
+      { school: "الابتدائية 81 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/3/17", greg: "2026/8/30", day: "الأحد", month: "أغسطس 2026" },
+
+      { school: "الشاطئ الثانوية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/3/18", greg: "2026/8/31", day: "الاثنين", month: "أغسطس 2026" },
+      { school: "عمر بن ابي ربيعة الابتدائية للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/3/18", greg: "2026/8/31", day: "الاثنين", month: "أغسطس 2026" },
+      { school: "حمزة بن عبدالمطلب الثانوية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/3/18", greg: "2026/8/31", day: "الاثنين", month: "أغسطس 2026" },
+      { school: "مكة المكرمة المتوسطة للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/3/18", greg: "2026/8/31", day: "الاثنين", month: "أغسطس 2026" },
+      { school: "الابتدائية 67 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/3/18", greg: "2026/8/31", day: "الاثنين", month: "أغسطس 2026" },
+
+      // سبتمبر 2026
+      { school: "ابي هريرة الابتدائية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/3/19", greg: "2026/9/1", day: "الثلاثاء", month: "سبتمبر 2026" },
+      { school: "سهيل بن عمرو الابتدائية للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/3/19", greg: "2026/9/1", day: "الثلاثاء", month: "سبتمبر 2026" },
+      { school: "الشاطئ الابتدائية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/3/19", greg: "2026/9/1", day: "الثلاثاء", month: "سبتمبر 2026" },
+      { school: "خالد بن سعيد الابتدائية للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/3/19", greg: "2026/9/1", day: "الثلاثاء", month: "سبتمبر 2026" },
+      { school: "الابتدائية 20 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/3/19", greg: "2026/9/1", day: "الثلاثاء", month: "سبتمبر 2026" },
+
+      { school: "احمد بن حنبل الثانوية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/3/20", greg: "2026/9/2", day: "الأربعاء", month: "سبتمبر 2026" },
+      { school: "الأمير تركي بن عبدالعزيز المتوسطة للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/3/20", greg: "2026/9/2", day: "الأربعاء", month: "سبتمبر 2026" },
+      { school: "عمر بن ابي ربيعة الابتدائية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/3/20", greg: "2026/9/2", day: "الأربعاء", month: "سبتمبر 2026" },
+      { school: "بلاط الشهداء الثانوية للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/3/20", greg: "2026/9/2", day: "الأربعاء", month: "سبتمبر 2026" },
+      { school: "الابتدائية الأولى برابغ للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/3/20", greg: "2026/9/2", day: "الأربعاء", month: "سبتمبر 2026" },
+
+      { school: "عمر بن ابي ربيعة الابتدائية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/3/21", greg: "2026/9/3", day: "الخميس", month: "سبتمبر 2026" },
+      { school: "مالك بن الريب الثانوية للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/3/21", greg: "2026/9/3", day: "الخميس", month: "سبتمبر 2026" },
+      { school: "ابي محجن الثقفي الثانوية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/3/21", greg: "2026/9/3", day: "الخميس", month: "سبتمبر 2026" },
+      { school: "الشاطئ الثانوية للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/3/21", greg: "2026/9/3", day: "الخميس", month: "سبتمبر 2026" },
+      { school: "الابتدائية 16 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/3/21", greg: "2026/9/3", day: "الخميس", month: "سبتمبر 2026" },
+
+      { school: "خالد بن سعيد الابتدائية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/4/3", greg: "2026/9/14", day: "الاثنين", month: "سبتمبر 2026" },
+      { school: "حسان بن ثابت المتوسطة للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/4/3", greg: "2026/9/14", day: "الاثنين", month: "سبتمبر 2026" },
+      { school: "مكة المكرمة المتوسطة للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/4/3", greg: "2026/9/14", day: "الاثنين", month: "سبتمبر 2026" },
+      { school: "ابي هريرة الابتدائية للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/4/3", greg: "2026/9/14", day: "الاثنين", month: "سبتمبر 2026" },
+      { school: "الابتدائية 81 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/4/3", greg: "2026/9/14", day: "الاثنين", month: "سبتمبر 2026" },
+
+      { school: "الشاطئ الثانوية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/4/6", greg: "2026/9/17", day: "الخميس", month: "سبتمبر 2026" },
+      { school: "حمزة بن عبدالمطلب الثانوية للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/4/6", greg: "2026/9/17", day: "الخميس", month: "سبتمبر 2026" },
+      { school: "عمر بن ابي ربيعة الابتدائية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/4/6", greg: "2026/9/17", day: "الخميس", month: "سبتمبر 2026" },
+      { school: "احمد بن حنبل الثانوية للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/4/6", greg: "2026/9/17", day: "الخميس", month: "سبتمبر 2026" },
+      { school: "الابتدائية 67 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/4/6", greg: "2026/9/17", day: "الخميس", month: "سبتمبر 2026" },
+
+      { school: "مالك بن الريب المتوسطة للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/4/16", greg: "2026/9/27", day: "الأحد", month: "سبتمبر 2026" },
+      { school: "مكة المكرمة المتوسطة للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/4/16", greg: "2026/9/27", day: "الأحد", month: "سبتمبر 2026" },
+      { school: "ابي ذر الغفاري المتوسط للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/4/16", greg: "2026/9/27", day: "الأحد", month: "سبتمبر 2026" },
+      { school: "ابي محجن الثقفي المتوسطة للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/4/16", greg: "2026/9/27", day: "الأحد", month: "سبتمبر 2026" },
+      { school: "الابتدائية 20 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/4/16", greg: "2026/9/27", day: "الأحد", month: "سبتمبر 2026" },
+
+      // أكتوبر 2026
+      { school: "حمزة بن عبدالمطلب الثانوية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/4/23", greg: "2026/10/4", day: "الأحد", month: "أكتوبر 2026" },
+      { school: "بلاط الشهداء الثانوية للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/4/23", greg: "2026/10/4", day: "الأحد", month: "أكتوبر 2026" },
+      { school: "الشاطئ الثانوية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/4/23", greg: "2026/10/4", day: "الأحد", month: "أكتوبر 2026" },
+      { school: "مكة المكرمة المتوسطة للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/4/23", greg: "2026/10/4", day: "الأحد", month: "أكتوبر 2026" },
+      { school: "الابتدائية الأولى برابغ للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/4/23", greg: "2026/10/4", day: "الأحد", month: "أكتوبر 2026" },
+
+      { school: "عمر بن ابي ربيعة الابتدائية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/5/1", greg: "2026/10/12", day: "الاثنين", month: "أكتوبر 2026" },
+      { school: "حسان بن ثابت المتوسطة للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/5/1", greg: "2026/10/12", day: "الاثنين", month: "أكتوبر 2026" },
+      { school: "سهيل بن عمرو الابتدائية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/5/1", greg: "2026/10/12", day: "الاثنين", month: "أكتوبر 2026" },
+      { school: "ابي هريرة الابتدائية للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/5/1", greg: "2026/10/12", day: "الاثنين", month: "أكتوبر 2026" },
+      { school: "الابتدائية 16 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/5/1", greg: "2026/10/12", day: "الاثنين", month: "أكتوبر 2026" },
+
+      { school: "مكة المكرمة المتوسطة للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/5/3", greg: "2026/10/14", day: "الأربعاء", month: "أكتوبر 2026" },
+      { school: "الأمير تركي بن عبدالعزيز المتوسطة للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/5/3", greg: "2026/10/14", day: "الأربعاء", month: "أكتوبر 2026" },
+      { school: "عمر بن ابي ربيعة الابتدائية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/5/3", greg: "2026/10/14", day: "الأربعاء", month: "أكتوبر 2026" },
+      { school: "خالد بن سعيد الابتدائية للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/5/3", greg: "2026/10/14", day: "الأربعاء", month: "أكتوبر 2026" },
+      { school: "الابتدائية 81 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/5/3", greg: "2026/10/14", day: "الأربعاء", month: "أكتوبر 2026" },
+
+      { school: "بلاط الشهداء الثانوية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/5/9", greg: "2026/10/20", day: "الثلاثاء", month: "أكتوبر 2026" },
+      { school: "ابي محجن الابتدائية للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/5/9", greg: "2026/10/20", day: "الثلاثاء", month: "أكتوبر 2026" },
+      { school: "مالك بن الريب الابتدائية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/5/9", greg: "2026/10/20", day: "الثلاثاء", month: "أكتوبر 2026" },
+      { school: "حسان بن ثابت المتوسطة للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/5/9", greg: "2026/10/20", day: "الثلاثاء", month: "أكتوبر 2026" },
+      { school: "الابتدائية 67 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/5/9", greg: "2026/10/20", day: "الثلاثاء", month: "أكتوبر 2026" },
+
+      { school: "الشاطئ الثانوية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/5/10", greg: "2026/10/21", day: "الأربعاء", month: "أكتوبر 2026" },
+      { school: "مكة المكرمة المتوسطة للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/5/10", greg: "2026/10/21", day: "الأربعاء", month: "أكتوبر 2026" },
+      { school: "حمزة بن عبدالمطلب الثانوية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/5/10", greg: "2026/10/21", day: "الأربعاء", month: "أكتوبر 2026" },
+      { school: "عمر بن ابي ربيعة الابتدائية للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/5/10", greg: "2026/10/21", day: "الأربعاء", month: "أكتوبر 2026" },
+      { school: "الابتدائية 20 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/5/10", greg: "2026/10/21", day: "الأربعاء", month: "أكتوبر 2026" },
+
+      { school: "ابي هريرة الابتدائية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/5/18", greg: "2026/10/28", day: "الخميس", month: "أكتوبر 2026" },
+      { school: "ابي ذر الغفاري المتوسط للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/5/18", greg: "2026/10/28", day: "الخميس", month: "أكتوبر 2026" },
+      { school: "حسان بن ثابت المتوسطة للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/5/18", greg: "2026/10/28", day: "الخميس", month: "أكتوبر 2026" },
+      { school: "سهيل بن عمرو الابتدائية للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/5/18", greg: "2026/10/28", day: "الخميس", month: "أكتوبر 2026" },
+      { school: "الابتدائية الأولى برابغ للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/5/18", greg: "2026/10/28", day: "الخميس", month: "أكتوبر 2026" },
+
+      // نوفمبر 2026
+      { school: "ابي محجن الثقفي المتوسطة للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/5/23", greg: "2026/11/3", day: "الثلاثاء", month: "نوفمبر 2026" },
+      { school: "الشاطئ الثانوية للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/5/23", greg: "2026/11/3", day: "الثلاثاء", month: "نوفمبر 2026" },
+      { school: "بلاط الشهداء الثانوية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/5/23", greg: "2026/11/3", day: "الثلاثاء", month: "نوفمبر 2026" },
+      { school: "مالك بن الريب الثانوية للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/5/23", greg: "2026/11/3", day: "الثلاثاء", month: "نوفمبر 2026" },
+      { school: "الابتدائية 16 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/5/23", greg: "2026/11/3", day: "الثلاثاء", month: "نوفمبر 2026" },
+
+      { school: "احمد بن حنبل الثانوية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/5/29", greg: "2026/11/9", day: "الاثنين", month: "نوفمبر 2026" },
+      { school: "الأمير تركي بن عبدالعزيز المتوسطة للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/5/29", greg: "2026/11/9", day: "الاثنين", month: "نوفمبر 2026" },
+      { school: "عمر بن ابي ربيعة الابتدائية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/5/29", greg: "2026/11/9", day: "الاثنين", month: "نوفمبر 2026" },
+      { school: "ابي ذر الغفاري المتوسط للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/5/29", greg: "2026/11/9", day: "الاثنين", month: "نوفمبر 2026" },
+      { school: "الابتدائية 81 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/5/29", greg: "2026/11/9", day: "الاثنين", month: "نوفمبر 2026" },
+
+      { school: "عمر بن ابي ربيعة الابتدائية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/6/1", greg: "2026/11/11", day: "الأربعاء", month: "نوفمبر 2026" },
+      { school: "مكة المكرمة المتوسطة للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/6/1", greg: "2026/11/11", day: "الأربعاء", month: "نوفمبر 2026" },
+      { school: "ابي هريرة الابتدائية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/6/1", greg: "2026/11/11", day: "الأربعاء", month: "نوفمبر 2026" },
+      { school: "الشاطئ الابتدائية للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/6/1", greg: "2026/11/11", day: "الأربعاء", month: "نوفمبر 2026" },
+      { school: "الابتدائية 67 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/6/1", greg: "2026/11/11", day: "الأربعاء", month: "نوفمبر 2026" },
+
+      { school: "حسان بن ثابت المتوسطة للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/6/5", greg: "2026/11/15", day: "الأحد", month: "نوفمبر 2026" },
+      { school: "عمر بن ابي ربيعة الابتدائية للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/6/5", greg: "2026/11/15", day: "الأحد", month: "نوفمبر 2026" },
+      { school: "سهيل بن عمرو الابتدائية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/6/5", greg: "2026/11/15", day: "الأحد", month: "نوفمبر 2026" },
+      { school: "الأمير تركي بن عبدالعزيز المتوسطة للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/6/5", greg: "2026/11/15", day: "الأحد", month: "نوفمبر 2026" },
+      { school: "الابتدائية 20 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/6/5", greg: "2026/11/15", day: "الأحد", month: "نوفمبر 2026" },
+
+      { school: "حمزة بن عبدالمطلب الثانوية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/6/8", greg: "2026/11/18", day: "الأربعاء", month: "نوفمبر 2026" },
+      { school: "بلاط الشهداء الثانوية للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/6/8", greg: "2026/11/18", day: "الأربعاء", month: "نوفمبر 2026" },
+      { school: "حسان بن ثابت المتوسطة للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/6/8", greg: "2026/11/18", day: "الأربعاء", month: "نوفمبر 2026" },
+      { school: "احمد بن حنبل الثانوية للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/6/8", greg: "2026/11/18", day: "الأربعاء", month: "نوفمبر 2026" },
+      { school: "الابتدائية الأولى برابغ للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/6/8", greg: "2026/11/18", day: "الأربعاء", month: "نوفمبر 2026" },
+
+      { school: "بلاط الشهداء الثانوية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/6/20", greg: "2026/11/30", day: "الاثنين", month: "نوفمبر 2026" },
+      { school: "الشاطئ الابتدائية للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/6/20", greg: "2026/11/30", day: "الاثنين", month: "نوفمبر 2026" },
+      { school: "ابي هريرة الابتدائية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/6/20", greg: "2026/11/30", day: "الاثنين", month: "نوفمبر 2026" },
+      { school: "عمر بن ابي ربيعة الابتدائية للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/6/20", greg: "2026/11/30", day: "الاثنين", month: "نوفمبر 2026" },
+      { school: "الابتدائية 16 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/6/20", greg: "2026/11/30", day: "الاثنين", month: "نوفمبر 2026" },
+
+      // ديسمبر 2026
+      { school: "الشاطئ الثانوية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/6/22", greg: "2026/12/2", day: "الأربعاء", month: "ديسمبر 2026" },
+      { school: "مالك بن الريب المتوسطة للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/6/22", greg: "2026/12/2", day: "الأربعاء", month: "ديسمبر 2026" },
+      { school: "ابي محجن الثقفي الثانوية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/6/22", greg: "2026/12/2", day: "الأربعاء", month: "ديسمبر 2026" },
+      { school: "خالد بن سعيد الابتدائية للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/6/22", greg: "2026/12/2", day: "الأربعاء", month: "ديسمبر 2026" },
+      { school: "الابتدائية 81 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/6/22", greg: "2026/12/2", day: "الأربعاء", month: "ديسمبر 2026" },
+
+      { school: "مكة المكرمة المتوسطة للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/6/26", greg: "2026/12/6", day: "الأحد", month: "ديسمبر 2026" },
+      { school: "الأمير تركي بن عبدالعزيز المتوسطة للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/6/26", greg: "2026/12/6", day: "الأحد", month: "ديسمبر 2026" },
+      { school: "ابي ذر الغفاري المتوسط للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/6/26", greg: "2026/12/6", day: "الأحد", month: "ديسمبر 2026" },
+      { school: "حسان بن ثابت المتوسطة للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/6/26", greg: "2026/12/6", day: "الأحد", month: "ديسمبر 2026" },
+      { school: "الابتدائية 67 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/6/26", greg: "2026/12/6", day: "الأحد", month: "ديسمبر 2026" },
+
+      { school: "ابي محجن الثقفي المتوسطة للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/7/5", greg: "2026/12/14", day: "الاثنين", month: "ديسمبر 2026" },
+      { school: "احمد بن حنبل الثانوية للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/7/5", greg: "2026/12/14", day: "الاثنين", month: "ديسمبر 2026" },
+      { school: "عمر بن ابي ربيعة الابتدائية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/7/5", greg: "2026/12/14", day: "الاثنين", month: "ديسمبر 2026" },
+      { school: "مالك بن الريب المتوسطة للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/7/5", greg: "2026/12/14", day: "الاثنين", month: "ديسمبر 2026" },
+      { school: "الابتدائية 20 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/7/5", greg: "2026/12/14", day: "الاثنين", month: "ديسمبر 2026" },
+
+      { school: "بلاط الشهداء الثانوية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/7/7", greg: "2026/12/16", day: "الأربعاء", month: "ديسمبر 2026" },
+      { school: "الشاطئ الابتدائية للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/7/7", greg: "2026/12/16", day: "الأربعاء", month: "ديسمبر 2026" },
+      { school: "مكة المكرمة المتوسطة للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/7/7", greg: "2026/12/16", day: "الأربعاء", month: "ديسمبر 2026" },
+      { school: "حمزة بن عبدالمطلب الثانوية للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/7/7", greg: "2026/12/16", day: "الأربعاء", month: "ديسمبر 2026" },
+      { school: "الابتدائية الأولى برابغ للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/7/7", greg: "2026/12/16", day: "الأربعاء", month: "ديسمبر 2026" },
+
+      { school: "ابي هريرة الابتدائية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/7/13", greg: "2026/12/22", day: "الثلاثاء", month: "ديسمبر 2026" },
+      { school: "خالد بن سعيد الابتدائية للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/7/13", greg: "2026/12/22", day: "الثلاثاء", month: "ديسمبر 2026" },
+      { school: "حسان بن ثابت المتوسطة للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/7/13", greg: "2026/12/22", day: "الثلاثاء", month: "ديسمبر 2026" },
+      { school: "سهيل بن عمرو الابتدائية للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/7/13", greg: "2026/12/22", day: "الثلاثاء", month: "ديسمبر 2026" },
+      { school: "الابتدائية 16 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/7/13", greg: "2026/12/22", day: "الثلاثاء", month: "ديسمبر 2026" },
+
+      { school: "الشاطئ الثانوية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/7/19", greg: "2026/12/28", day: "الاثنين", month: "ديسمبر 2026" },
+      { school: "عمر بن ابي ربيعة الابتدائية للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/7/19", greg: "2026/12/28", day: "الاثنين", month: "ديسمبر 2026" },
+      { school: "الأمير تركي بن عبدالعزيز المتوسطة للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/7/19", greg: "2026/12/28", day: "الاثنين", month: "ديسمبر 2026" },
+      { school: "ابي ذر الغفاري المتوسط للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/7/19", greg: "2026/12/28", day: "الاثنين", month: "ديسمبر 2026" },
+      { school: "الابتدائية 81 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/7/19", greg: "2026/12/28", day: "الاثنين", month: "ديسمبر 2026" },
+
+      // يناير 2027
+      { school: "حمزة بن عبدالمطلب الثانوية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/7/25", greg: "2027/1/3", day: "الأحد", month: "يناير 2027" },
+      { school: "احمد بن حنبل الثانوية للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/7/25", greg: "2027/1/3", day: "الأحد", month: "يناير 2027" },
+      { school: "بلاط الشهداء الثانوية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/7/25", greg: "2027/1/3", day: "الأحد", month: "يناير 2027" },
+      { school: "الشاطئ الثانوية للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/7/25", greg: "2027/1/3", day: "الأحد", month: "يناير 2027" },
+      { school: "الابتدائية 67 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/7/25", greg: "2027/1/3", day: "الأحد", month: "يناير 2027" },
+
+      { school: "ابي ذر الغفاري المتوسط للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/7/26", greg: "2027/1/4", day: "الاثنين", month: "يناير 2027" },
+      { school: "حسان بن ثابت المتوسطة للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/7/26", greg: "2027/1/4", day: "الاثنين", month: "يناير 2027" },
+      { school: "عمر بن ابي ربيعة الابتدائية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/7/26", greg: "2027/1/4", day: "الاثنين", month: "يناير 2027" },
+      { school: "مكة المكرمة المتوسطة للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/7/26", greg: "2027/1/4", day: "الاثنين", month: "يناير 2027" },
+      { school: "الابتدائية 20 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/7/26", greg: "2027/1/4", day: "الاثنين", month: "يناير 2027" },
+
+      { school: "الشاطئ الابتدائية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/7/27", greg: "2027/1/5", day: "الثلاثاء", month: "يناير 2027" },
+      { school: "ابي هريرة الابتدائية للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/7/27", greg: "2027/1/5", day: "الثلاثاء", month: "يناير 2027" },
+      { school: "سهيل بن عمرو الابتدائية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/7/27", greg: "2027/1/5", day: "الثلاثاء", month: "يناير 2027" },
+      { school: "خالد بن سعيد الابتدائية للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/7/27", greg: "2027/1/5", day: "الثلاثاء", month: "يناير 2027" },
+      { school: "الابتدائية 16 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/7/27", greg: "2027/1/5", day: "الثلاثاء", month: "يناير 2027" },
+
+      { school: "مكة المكرمة المتوسطة للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/7/28", greg: "2027/1/6", day: "الأربعاء", month: "يناير 2027" },
+      { school: "ابي ذر الغفاري المتوسط للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/7/28", greg: "2027/1/6", day: "الأربعاء", month: "يناير 2027" },
+      { school: "الشاطئ الابتدائية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/7/28", greg: "2027/1/6", day: "الأربعاء", month: "يناير 2027" },
+      { school: "الأمير تركي بن عبدالعزيز المتوسطة للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/7/28", greg: "2027/1/6", day: "الأربعاء", month: "يناير 2027" },
+      { school: "الابتدائية 81 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/7/28", greg: "2027/1/6", day: "الأربعاء", month: "يناير 2027" },
+
+      { school: "عمر بن ابي ربيعة الابتدائية للتعليم المستمر", supervisor: "أحمد علي الزهراني", hijri: "1448/7/29", greg: "2027/1/7", day: "الخميس", month: "يناير 2027" },
+      { school: "مكة المكرمة المتوسطة للتعليم المستمر", supervisor: "أديب عبدالرحمن مليباري", hijri: "1448/7/29", greg: "2027/1/7", day: "الخميس", month: "يناير 2027" },
+      { school: "ابي هريرة الابتدائية للتعليم المستمر", supervisor: "صالح جابر القبيسي", hijri: "1448/7/29", greg: "2027/1/7", day: "الخميس", month: "يناير 2027" },
+      { school: "حسان بن ثابت المتوسطة للتعليم المستمر", supervisor: "حميد عطا الله القريقري", hijri: "1448/7/29", greg: "2027/1/7", day: "الخميس", month: "يناير 2027" },
+      { school: "الابتدائية 67 للتعليم المستمر", supervisor: "فوزية علي الغامدي", hijri: "1448/7/29", greg: "2027/1/7", day: "الخميس", month: "يناير 2027" }
+    ];
+
+    function loadMap(key) {
+      try {
+        return JSON.parse(localStorage.getItem(key) || "{}");
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function saveMap(key, map) {
+      try {
+        localStorage.setItem(key, JSON.stringify(map));
+      } catch (e) {}
+    }
+
+    const savedStatuses = loadMap(STATUS_STORAGE_KEY);
+    const savedNotes = loadMap(NOTES_STORAGE_KEY);
+
+    const visitsData = rawScheduleData.map((item, index) => {
+      const id = `visit_${index}`;
+      return {
+        ...item,
+        id,
+        status: savedStatuses[id] === "منفذة" ? "منفذة" : "مجدولة",
+        note: typeof savedNotes[id] === "string" ? savedNotes[id] : ""
+      };
+    });
+
+    const searchInput = document.getElementById("searchInput");
+    const supervisorFilter = document.getElementById("supervisorFilter");
+    const schoolFilter = document.getElementById("schoolFilter");
+    const monthFilter = document.getElementById("monthFilter");
+    const statusFilter = document.getElementById("statusFilter");
+    const resetBtn = document.getElementById("resetBtn");
+    const exportBtn = document.getElementById("exportBtn");
+    const clearStatusBtn = document.getElementById("clearStatusBtn");
+    const scheduleBody = document.getElementById("scheduleBody");
+    const monthlySummaryGrid = document.getElementById("monthlySummaryGrid");
+    const emptyBox = document.getElementById("emptyBox");
+
+    function populateSelects() {
+      const supervisors = [...new Set(visitsData.map(d => d.supervisor))];
+      const schools = [...new Set(visitsData.map(d => d.school))];
+      const months = [...new Set(visitsData.map(d => d.month))];
+
+      supervisors.forEach(s => {
+        const opt = document.createElement("option");
+        opt.value = s;
+        opt.textContent = s;
+        supervisorFilter.appendChild(opt);
+      });
+
+      schools.forEach(sc => {
+        const opt = document.createElement("option");
+        opt.value = sc;
+        opt.textContent = sc;
+        schoolFilter.appendChild(opt);
+      });
+
+      months.forEach(m => {
+        const opt = document.createElement("option");
+        opt.value = m;
+        opt.textContent = m;
+        monthFilter.appendChild(opt);
+      });
+    }
+
+    function getFilteredRows() {
+      const q = searchInput.value.trim().toLowerCase();
+      const sup = supervisorFilter.value;
+      const sch = schoolFilter.value;
+      const mon = monthFilter.value;
+      const st = statusFilter.value;
+
+      return visitsData.filter(item => {
+        const matchSup = sup === "الكل" || item.supervisor === sup;
+        const matchSch = sch === "الكل" || item.school === sch;
+        const matchMon = mon === "الكل" || item.month === mon;
+        const matchSt = st === "الكل" || item.status === st;
+        const matchSearch = !q || Object.values(item).some(val =>
+          String(val).toLowerCase().includes(q)
+        );
+        return matchSup && matchSch && matchMon && matchSt && matchSearch;
+      });
+    }
+
+    function calcPercentage(done, total) {
+      if (!total) return 0;
+      return Math.round((done / total) * 100);
+    }
+
+    function updateStats(rows) {
+      const doneCount = rows.filter(r => r.status === "منفذة").length;
+      const rate = calcPercentage(doneCount, rows.length);
+      document.getElementById("statTotal").textContent = rows.length;
+      document.getElementById("statDone").textContent = doneCount;
+      document.getElementById("statScheduled").textContent = rows.length - doneCount;
+      document.getElementById("statRate").textContent = `${rate}%`;
+      document.getElementById("statSchools").textContent = new Set(rows.map(r => r.school)).size;
+    }
+
+    function renderMonthlySummary(rows) {
+      monthlySummaryGrid.innerHTML = "";
+
+      if (rows.length === 0) {
+        monthlySummaryGrid.innerHTML = `<div class="empty-box">لا توجد بيانات شهرية لعرضها وفق التصفية الحالية.</div>`;
+        return;
+      }
+
+      const supervisors = [...new Set(rows.map(r => r.supervisor))];
+      const allMonths = [...new Set(rawScheduleData.map(r => r.month))];
+
+      supervisors.forEach(sup => {
+        const supRows = rows.filter(r => r.supervisor === sup);
+        const supDone = supRows.filter(r => r.status === "منفذة").length;
+        const supRate = calcPercentage(supDone, supRows.length);
+
+        const box = document.createElement("div");
+        box.className = "supervisor-box";
+
+        const monthsHtml = allMonths
+          .map(m => {
+            const mRows = supRows.filter(r => r.month === m);
+            if (mRows.length === 0) return "";
+            const mDone = mRows.filter(r => r.status === "منفذة").length;
+            return `
+              <div class="month-row">
+                <span>${m}</span>
+                <span class="month-counts">${mDone} / ${mRows.length}</span>
+              </div>
+            `;
+          })
+          .join("");
+
+        box.innerHTML = `
+          <div class="supervisor-box-header">
+            <strong>${sup}</strong>
+            <span class="rate-pill">${supRate}% (${supDone}/${supRows.length})</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width: ${supRate}%;"></div>
+          </div>
+          ${monthsHtml}
+        `;
+        monthlySummaryGrid.appendChild(box);
+      });
+    }
+
+    function toggleStatus(visitId) {
+      const target = visitsData.find(v => v.id === visitId);
+      if (!target) return;
+      target.status = target.status === "منفذة" ? "مجدولة" : "منفذة";
+      savedStatuses[visitId] = target.status;
+      saveMap(STATUS_STORAGE_KEY, savedStatuses);
+      renderAll();
+    }
+
+    function updateNote(visitId, value) {
+      const target = visitsData.find(v => v.id === visitId);
+      if (!target) return;
+      target.note = value;
+      if (value.trim()) {
+        savedNotes[visitId] = value;
+      } else {
+        delete savedNotes[visitId];
+      }
+      saveMap(NOTES_STORAGE_KEY, savedNotes);
+
+      const printSpan = document.getElementById(`print_note_${visitId}`);
+      if (printSpan) printSpan.textContent = value;
+    }
+
+    function escapeAttr(str) {
+      return String(str).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+    }
+
+    function renderTable(rows) {
+      scheduleBody.innerHTML = "";
+
+      if (rows.length === 0) {
+        emptyBox.style.display = "block";
+        return;
+      }
+
+      emptyBox.style.display = "none";
+
+      rows.forEach((row, index) => {
+        const isDone = row.status === "منفذة";
+        const tr = document.createElement("tr");
+        if (isDone) tr.classList.add("is-done");
+
+        const btnClass = isDone ? "status-done" : "status-scheduled";
+        const btnLabel = isDone ? "✓ منفذة" : "مجدولة";
+
+        tr.innerHTML = `
+          <td>${index + 1}</td>
+          <td>${row.school}</td>
+          <td><strong>${row.supervisor}</strong></td>
+          <td dir="ltr" style="text-align: right;">${row.hijri} م / ${row.greg}</td>
+          <td>${row.day}</td>
+          <td><span class="badge-month">${row.month}</span></td>
+          <td>
+            <button class="status-btn ${btnClass}" onclick="toggleStatus('${row.id}')" title="اضغط لتبديل الحالة">
+              ${btnLabel}
+            </button>
+          </td>
+          <td>
+            <input
+              type="text"
+              class="note-input"
+              placeholder="أضف ملاحظة..."
+              value="${escapeAttr(row.note)}"
+              oninput="updateNote('${row.id}', this.value)"
+            >
+            <span class="note-print-text" id="print_note_${row.id}">${escapeAttr(row.note)}</span>
+          </td>
+        `;
+        scheduleBody.appendChild(tr);
+      });
+    }
+
+    function renderAll() {
+      const rows = getFilteredRows();
+      updateStats(rows);
+      renderMonthlySummary(rows);
+      renderTable(rows);
+    }
+
+    function exportToCSV() {
+      const rows = getFilteredRows();
+      const headers = ["#", "اسم المدرسة المزورة", "اسم المشرف الزائر", "التاريخ الهجري", "التاريخ الميلادي", "اليوم", "الشهر", "حالة الزيارة", "ملاحظة الزيارة"];
+      const lines = [
+        headers.join(","),
+        ...rows.map((r, i) => [
+          i + 1,
+          `"${r.school.replace(/"/g, '""')}"`,
+          `"${r.supervisor.replace(/"/g, '""')}"`,
+          `"${r.hijri}"`,
+          `"${r.greg}"`,
+          `"${r.day}"`,
+          `"${r.month}"`,
+          `"${r.status}"`,
+          `"${(r.note || "").replace(/"/g, '""')}"`
+        ].join(","))
+      ];
+
+      const BOM = "\uFEFF";
+      const blob = new Blob([BOM + lines.join("\n")], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "خطة_متابعة_مدارس_التعليم_المستمر_1448هـ.csv";
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    searchInput.addEventListener("input", renderAll);
+    supervisorFilter.addEventListener("change", renderAll);
+    schoolFilter.addEventListener("change", renderAll);
+    monthFilter.addEventListener("change", renderAll);
+    statusFilter.addEventListener("change", renderAll);
+
+    resetBtn.addEventListener("click", () => {
+      searchInput.value = "";
+      supervisorFilter.value = "الكل";
+      schoolFilter.value = "الكل";
+      monthFilter.value = "الكل";
+      statusFilter.value = "الكل";
+      renderAll();
+    });
+
+    clearStatusBtn.addEventListener("click", () => {
+      visitsData.forEach(v => {
+        v.status = "مجدولة";
+        delete savedStatuses[v.id];
+      });
+      saveMap(STATUS_STORAGE_KEY, savedStatuses);
+      renderAll();
+    });
+
+    exportBtn.addEventListener("click", exportToCSV);
+
+    populateSelects();
+    renderAll();
+  </script>
+</body>
+</html>
